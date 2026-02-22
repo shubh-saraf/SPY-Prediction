@@ -1,4 +1,4 @@
-# SPY Prediction Model using Global Market Sentiment
+# SPY-Global-Sentiment-Prediction
 
 This project implements a Multiple Linear Regression model to predict the next-day price changes of the SPY (S&P 500 ETF) based on intraday performance and lagged returns of major global indices.
 
